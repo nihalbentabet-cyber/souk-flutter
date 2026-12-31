@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "229572615136",
+    "project_id": "souk-flutter",
+    "storage_bucket": "souk-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:229572615136:android:25b1ca3777a00a2cdd6985",
+        "android_client_info": {
+          "package_name": "com.example.souk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnrPy79V-XaduyGOP1OuZJwo0zLIRWa7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
